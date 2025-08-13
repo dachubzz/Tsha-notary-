@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tsha’monet Hudson — Mobile Notary Public</title>
+  <meta name="description" content="Reliable mobile notary services by Tsha’monet Hudson. Fast, friendly, and convenient notarization at your location." />
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0b2d2a">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tsha’monet Hudson — Mobile Notary Public">
+  <meta property="og:description" content="Fast, friendly, and convenient notarization at your location.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-cover.png">
+  <!-- JSON-LD LocalBusiness (Notary) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Notary",
+    "name": "Tsha’monet Hudson",
+    "image": "assets/og-cover.png",
+    "areaServed": "Your City & Surrounding Areas",
+    "url": "",
+    "telephone": "",
+    "email": "",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Your City",
+      "addressRegion": "Your State",
+      "postalCode": "ZIP",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 08:00-20:00",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="assets/logo.svg" alt="Tsha’monet Hudson Notary logo" width="32" height="32">
+      <span>Tsha’monet Hudson</span>
+      <small>Notary Public</small>
+    </a>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="#book">Book</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Mobile Notary, right when you need it.</h1>
+        <p>Hi, I’m <strong>Tsha’monet Hudson</strong> — a reliable, friendly notary who comes to you.
+           Evenings & weekends available by appointment.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#book">Book an Appointment</a>
+          <a class="btn btn-ghost" href="tel:+1-000-000-0000">Call now</a>
+        </div>
+        <ul class="trust">
+          <li>✍️ General notarizations</li>
+          <li>🏠 Real estate & loan signings</li>
+          <li>🏥 Hospital & senior visits</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>General Notarizations</h3>
+          <p>Acknowledgments, jurats, oaths/affirmations, copy certifications, and more.</p>
+        </article>
+        <article class="card">
+          <h3>Loan Signing Support</h3>
+          <p>Purchase, refinance, HELOC, seller packages — accurate and on-time signings.</p>
+        </article>
+        <article class="card">
+          <h3>Mobile & After‑Hours</h3>
+          <p>On‑site notarization at your home, office, hospital, or coffee shop. Evenings & weekends by request.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing" class="section alt">
+      <h2>Pricing</h2>
+      <div class="pricing">
+        <div class="price-item">
+          <h3>Per Notarized Signature</h3>
+          <p class="price">$10–$15</p>
+          <p class="note">Set your state‑approved rate here.</p>
+        </div>
+        <div class="price-item">
+          <h3>Mobile Travel Fee</h3>
+          <p class="price">$25–$50+</p>
+          <p class="note">Based on distance/time. Confirm when booking.</p>
+        </div>
+        <div class="price-item">
+          <h3>Loan Signings</h3>
+          <p class="price">$100–$200+</p>
+          <p class="note">Package size & scanbacks may affect fee.</p>
+        </div>
+      </div>
+      <p class="disclaimer"><strong>Note:</strong> I am not an attorney and cannot give legal advice.</p>
+    </section>
+
+    <section id="coverage" class="section">
+      <h2>Coverage Area</h2>
+      <p>Serving <em>Your City & Surrounding Areas</em>. Add a list of neighborhoods or zip codes you cover.</p>
+      <ul class="pills">
+        <li>Downtown</li>
+        <li>Midtown</li>
+        <li>Northside</li>
+        <li>Hospitals & Care Centers</li>
+      </ul>
+    </section>
+
+    <section id="book" class="section alt">
+      <h2>Book an Appointment</h2>
+      <form id="booking-form" class="form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <div class="grid">
+          <label>Full Name
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>Phone
+            <input type="tel" name="phone" required placeholder="(555) 555‑5555" />
+          </label>
+          <label>Preferred Date
+            <input type="date" name="date" required />
+          </label>
+          <label>Preferred Time
+            <input type="time" name="time" required />
+          </label>
+          <label>Location / Address
+            <input type="text" name="location" required placeholder="Where should I meet you?" />
+          </label>
+          <label class="full">Service Needed
+            <select name="service" required>
+              <option value="">Select…</option>
+              <option>General notarization</option>
+              <option>Loan signing</option>
+              <option>Oath / affirmation</option>
+              <option>Copy certification</option>
+              <option>Other (describe below)</option>
+            </select>
+          </label>
+          <label class="full">Notes
+            <textarea name="notes" rows="4" placeholder="Document type, number of signers, ID details, parking info, etc."></textarea>
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Request</button>
+        <p class="tiny">Prefer text or call? <a href="tel:+1-000-000-0000">+1 (000) 000‑0000</a> • <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      </form>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>FAQ</h2>
+      <details>
+        <summary>What ID do I need?</summary>
+        <p>A government‑issued photo ID such as a driver’s license or passport. The name on the ID must match the document.</p>
+      </details>
+      <details>
+        <summary>Do you accept last‑minute requests?</summary>
+        <p>Often yes — text or call and I’ll do my best to accommodate.</p>
+      </details>
+      <details>
+        <summary>Can you provide witnesses?</summary>
+        <p>Witnesses can be arranged with advance notice. Additional fees may apply.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <strong>Tsha’monet Hudson</strong><br>
+        Notary Public • Mobile Services
+        <p class="tiny">Your City, Your State • Mon–Sun 8am–8pm</p>
+      </div>
+      <div>
+        <a class="footer-link" href="tel:+1-000-000-0000">Call</a><br>
+        <a class="footer-link" href="sms:+10000000000">Text</a><br>
+        <a class="footer-link" href="mailto:your.email@example.com">Email</a>
+      </div>
+      <div>
+        <p class="tiny">I am not an attorney and cannot provide legal advice.</p>
+        <p class="tiny">© <span id="year"></span> Tsha’monet Hudson. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
